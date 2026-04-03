@@ -10,7 +10,7 @@ api_key = os.getenv("GEMINI_API_KEY")
 
 if api_key:
     genai.configure(api_key=api_key)
-    model = genai.GenerativeModel("gemini-1.5-pro")
+    model = genai.GenerativeModel("gemini-1.5-flash")
     
     if "chat" not in st.session_state:
         st.session_state.chat = model.start_chat(history=[])
